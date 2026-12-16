@@ -12,9 +12,6 @@
   },
   "dependencies": {
     "@community-cti/schema": "workspace:*",
-    "nodemailer": "^6.9.16"
-  },
-  "devDependencies": {
-    "@types/nodemailer": "^6.4.17"
+    "nodemailer": "^10.6.7"
   }
 }
